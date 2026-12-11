@@ -12,7 +12,7 @@
 | 混合仓库子目录 | skill 嵌在某个项目仓库的子目录中 |
 | 本仓库收录 | 原来只有本地版本，内容直接放在本仓库 |
 | 提示词工作流 | 手动使用的提示词，没有 `SKILL.md` |
-| 第三方改版 | 基于他人的 skill 做了本地修改，链接指向上游 |
+| 第三方改版 | 基于他人的 skill 做了本地修改；改版已收录的链接指向本仓库，否则指向上游 |
 
 ## [科研写作](01-scientific-writing/README.md)
 
@@ -39,7 +39,7 @@
 
 | Skill | 用途 | 触发场景 | 类型 |
 | --- | --- | --- | --- |
-| [nature-figure](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure) | 用 Python 或 R 创建、修改、审查和导出投稿级科研图件，包括多面板图、机制示意图和图形摘要草稿。 | 论文配图、科研绘图、多面板图、投稿图件审查。不用于交互看板、数据清洗或纯统计分析。 | 第三方改版 |
+| [nature-figure](03-figures-and-slides/nature-figure/) | 用 Python 或 R 创建、修改、审查和导出投稿级科研图件，包括多面板图、机制示意图和图形摘要草稿。本地改版：只导出 PNG，图内除图例外不加辅助文字。 | 论文配图、科研绘图、多面板图、投稿图件审查。不用于交互看板、数据清洗或纯统计分析。 | 第三方改版 |
 | [image-gen](https://github.com/shizaishiwo323/claude-relay-public/tree/main/extras/skills/image-gen) | 让 Claude 调用本机 Codex 的图像生成能力，生成或编辑插画、海报、封面、配图、Logo 草图和照片风格图。 | 用户要一张真实的位图时自动使用。流程图、SVG 和数据图不用它。 | 混合仓库子目录 |
 | [rebuild-scientific-poster-ppt](https://github.com/shizaishiwo323/rebuild-scientific-poster-ppt) | 把科研海报、图形摘要或高密度单页参考图高保真重建为可编辑 PowerPoint。参考图决定版式，论文决定科研图、公式、单位和结论。 | 手上有 PNG、JPG 或 PDF 参考图和配套论文，需要可编辑 PPTX、子图拆分还原、渲染对比和逐子图审核。 | 独立仓库 |
 | [学术PPT制作流程](https://github.com/shizaishiwo323/gpt-literature-management/tree/main/%E5%AD%A6%E6%9C%AFPPT%E5%88%B6%E4%BD%9C%E6%B5%81%E7%A8%8B) | 两阶段提示词流程：先根据论文、实验数据和结果图生成 16:9 开题答辩 PPT 图片，再按原顺序重建为可编辑 PPTX。 | 在支持创建图片的 GPT 网页对话中制作开题答辩或组会 PPT。 | 提示词工作流 |

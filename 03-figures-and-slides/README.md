@@ -16,9 +16,9 @@
 
 **输出：** 绘图脚本、图件文件和质检结果。本地改版只输出 PNG（默认 600 dpi）。
 
-**说明：** 上游为 `Yuan1z0825/nature-skills`（Apache-2.0）。本地改版增加了优先级最高的本地规则，改动未发布，这里只保留索引。
+**说明：** 上游为 `Yuan1z0825/nature-skills`（Apache-2.0）。本仓库收录的是本地改版，增加了两条优先级最高的规则：只导出 PNG；图内除图例外不加辅助文字（标题、子图字母、注释、显著性标记、数值标签等）。改动见 [MODIFICATIONS.md](nature-figure/MODIFICATIONS.md)。
 
-**链接：** [nature-figure](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure)
+**链接：** [nature-figure（本地改版）](nature-figure/)；上游：[Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-figure)
 
 ## image-gen
 
